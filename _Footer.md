@@ -41,7 +41,7 @@ Each mark from one reviewer related to one type of wine.
  
 
 
-
+![UMLdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/UMLdiagram.jpg)
 
 
 # **Public API Service:**
