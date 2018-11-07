@@ -40,7 +40,7 @@ An article is related to several wines.
 Each mark from one reviewer related to one type of wine.  
  
 
-
+# **UML Class Diagram:**  
 ![UMLdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/UMLdiagram.jpg)
 
 
