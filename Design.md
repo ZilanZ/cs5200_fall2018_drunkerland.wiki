@@ -1,4 +1,4 @@
-# [Class Diagram](https://github.com/ZilanZ/cs5200_fall2018_drunkerland/blob/master/project_files/classDiagram.jpg)
+# [Class Diagram](https://github.com/ZilanZ/cs5200_fall2018_drunkerland/blob/master/project_files/ClassDiagram.jpg)
 
 # Reification Process
 ## Naive UML diagram
