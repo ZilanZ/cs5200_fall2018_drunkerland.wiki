@@ -41,7 +41,7 @@ Each mark from one reviewer related to one type of wine.
  
 
 # **UML Class Diagram:**  
-![UMLClassdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram.jpg)
+![UMLClassdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram2.jpg)
 
 
 # **Public API Service:**
