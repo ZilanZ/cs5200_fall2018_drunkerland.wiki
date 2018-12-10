@@ -39,7 +39,7 @@ Item comes from stock.
 An article is related to several wines.  
 
 # **Domain Objects:**
-Wine ()
+Wine (**id**, _supplier_id_, appellation, color, country, date, is_primeurs, name, name_url, region, score, vintage)
 
 Stock ()
 
@@ -63,3 +63,5 @@ We plan to map link of each wine object to the public service directly. When use
  
 
 
+
+***
