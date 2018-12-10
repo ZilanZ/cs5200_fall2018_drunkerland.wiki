@@ -40,8 +40,11 @@ An article is related to several wines.
 
 # **Domain Objects:**
 Wine ()
+
 Stock ()
+
 Order ()
+
 Article ()
 
 # **UML Class Diagram:**  
