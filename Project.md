@@ -43,9 +43,9 @@ Wine (**id**, _supplier_id_, appellation, color, country, date, is_primeurs, nam
 
 Stock (**id**, _vendor_id_, _wine_id_, amount, available, purchasing_price, selling_price)
 
-Order ()
+Order (**id**, _consumer_id_, created, destination, status, total_price)
 
-Article ()
+Article (**id**, _reviewer_id_, created, title, updated, views)
 
 # **UML Class Diagram:**  
 ![UMLClassdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram2.jpg)
