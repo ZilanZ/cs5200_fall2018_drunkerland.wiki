@@ -47,6 +47,8 @@ Order (**id**, _consumer_id_, created, destination, status, total_price)
 
 Article (**id**, _reviewer_id_, created, title, updated, views)
 
+**Primary Key** is **Bold**, and _Foreign Key_ is _Italic_.
+
 # **UML Class Diagram:**  
 ![UMLClassdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram2.jpg)
 
