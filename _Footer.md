@@ -37,8 +37,12 @@ Each item can be tracked by one package.
 Stock contains information of wines.  
 Item comes from stock.  
 An article is related to several wines.  
-Each mark from one reviewer related to one type of wine.  
- 
+
+# **Domain Objects:**
+Wine ()
+Stock ()
+Order ()
+Article ()
 
 # **UML Class Diagram:**  
 ![UMLClassdiagram](https://raw.githubusercontent.com/wiki/wendy921/hello-world/ClassDiagram2.jpg)
