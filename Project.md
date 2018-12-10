@@ -41,7 +41,7 @@ An article is related to several wines.
 # **Domain Objects:**
 Wine (**id**, _supplier_id_, appellation, color, country, date, is_primeurs, name, name_url, region, score, vintage)
 
-Stock ()
+Stock (**id**, _vendor_id_, _wine_id_, amount, available, purchasing_price, selling_price)
 
 Order ()
 
