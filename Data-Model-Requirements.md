@@ -8,6 +8,10 @@ A supplier can produce a wine and add its profile to table Wine.
 2. Vendor and Stock  
 A vendor has several stocks, and can modify them if needed.
 3. Consumer and Order  
-A consumer can place a order.
+A consumer can place an order.
 4. Reviewer and Article  
-A reviewer can write a article for a wine.
+A reviewer can write an article for a wine.
+
+## Domain to Domain Object Relationship
+1.Wine and Stock
+
