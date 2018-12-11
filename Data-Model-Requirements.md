@@ -20,5 +20,12 @@ A wine can has relationship with several articles, and an articles can introduce
 
 ## One to Many Relationship  
 1. Supplier and Wine  
-A supplier can produce many kinds of wines.
-
+A supplier can produce many kinds of wines.  
+2. Vendor and Stock  
+A vendor can has several stocks.
+3. Consumer and Order  
+A consumer can place many orders.
+4. Reviewer and Article  
+A reviewer can write many articles.
+5. Wine and Stock  
+A wine can has many stocks.
