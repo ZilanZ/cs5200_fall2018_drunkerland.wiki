@@ -14,9 +14,9 @@ A reviewer can write an article for a wine.
 
 ## Domain to Domain Object Relationship  
 1. Wine and Stock  
-A wine can has several stocks.   
+A wine can have several stocks.   
 2. Wine and Article  
-A wine can has relationship with several articles, and an articles can introduce several wines.
+A wine can have relationship with several articles, and an articles can introduce several wines.
 
 ## One to Many Relationship  
 1. Supplier and Wine  
@@ -28,4 +28,8 @@ A consumer can place many orders.
 4. Reviewer and Article  
 A reviewer can write many articles.
 5. Wine and Stock  
-A wine can has many stocks.
+A wine can has many stocks.  
+
+## Many to Many Relationship
+1. Consumer and Reviewer  
+A consumer can follow many reviewers, and a reviewer can have many followers.
