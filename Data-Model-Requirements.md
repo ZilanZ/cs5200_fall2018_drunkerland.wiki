@@ -3,4 +3,11 @@
  A consumer can follow many reviewers, and a reviewer can check out who are following them.
 
 ## User to Domain Object Relationship
-1. 
+1. Supplier and Wine
+ A supplier can produce a wine and add its profile to table Wine.
+2. Vendor and Stock
+ A vendor has several stocks, and can modify them if needed.
+3. Consumer and Order
+ A consumer can place a order.
+4. Reviewer and Article
+ A reviewer can write a article for a wine.
