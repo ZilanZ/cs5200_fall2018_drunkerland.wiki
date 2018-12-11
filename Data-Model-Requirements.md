@@ -17,8 +17,6 @@ A reviewer can write an article for a wine.
 A wine can has several stocks.   
 2. Wine and Article  
 A wine can has relationship with several articles, and an articles can introduce several wines.
-2.Wine and Article  
-A wine can has relationship with several articles, and an articles can introduce several wines.
 
 ## One to Many Relationship  
 1. Supplier and Wine  
