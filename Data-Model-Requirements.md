@@ -12,7 +12,7 @@ A consumer can place an order.
 4. Reviewer and Article  
 A reviewer can write an article for a wine.
 
-## Domain to Domain Object Relationship
+## Domain to Domain Object Relationship  
 1.Wine and Stock  
 A wine can has several stocks.  
 2.Wine and Article  
