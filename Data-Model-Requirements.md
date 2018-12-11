@@ -32,4 +32,8 @@ A wine can have many stocks.
 
 ## Many to Many Relationship
 1. Consumer and Reviewer  
-A consumer can follow many reviewers, and a reviewer can have many followers.
+A consumer can follow many reviewers, and a reviewer can have many followers.  
+
+## Generalization
+1. User and Supplier, Vendor, Consumer, Reviewer  
+User is the abstract class, and Supplier, Vendor, Consumer and Reviewer are all its children.
