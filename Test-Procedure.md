@@ -13,7 +13,7 @@ test administering at least one type of user:
 
 ## End User 1 CRUD (alice/alice) Test  
 1. Placing an order  
-Using API addOrderForConsumer([http://localhost:8080/rest/api/consumers/{cId}/order/{oId}]) with PUT method
+Using API addOrderForConsumer(http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method
 
 ## End User 2 CRUD (bob/bob) Test
 
