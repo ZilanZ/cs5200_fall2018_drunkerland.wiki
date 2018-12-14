@@ -60,7 +60,12 @@ Stock (**id integer**,
  purchasing_price float,  
  selling_price float)
 
-Order (**id**, _consumer_id_, created, destination, status, total_price)
+Order (**id integer**,  
+ _consumer_id integer_,  
+ created date,  
+ destination varchar,  
+ status varchar,  
+ total_price float)
 
 Article (**id**, _reviewer_id_, created, title, updated, views)
 
