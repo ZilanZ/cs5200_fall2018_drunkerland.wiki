@@ -27,6 +27,11 @@ test administering at least one type of user:
 Using API createOrder (http://localhost:8080/rest/api/orders) with POST method.   
 Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method.  
 (cId refers to consumer.id and oId refers to order.id).  
+Using API addItemToOrder (http://localhost:8080/rest/api/orders/{oId}/item/{iId}) with PUT method.  
+(oId refers to order.id and iId refers to item.id).   
+Using API addPackageToItem (http://localhost:8080/rest/api/items/{iId}/package/{pId}) with PUT method.  
+(iId refers to item.id and pId refers to package.id). 
+  
 (2) Retrieve an order or orders  
 Using API findAllOrders (http://localhost:8080/rest/api/orders) with GET method.   
 Using API findOrderById (http://localhost:8080/rest/api/orders/{id}) with GET method.  
@@ -54,6 +59,8 @@ Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DE
 1. CRUD Article  
 (1) Create an article   
 Using API createArticle (http://localhost:8080/rest/api/articles) with POST method.  
+Using API addArticleToReviewer (http://localhost:8080/rest/api/reviewers/{rId}/article/{aId}) with PUT method.  
+(rId refers to reviewer.id and aId refers to article.id).   
 (2) Retrieve an article or articles  
 Using API findAllArticles (http://localhost:8080/rest/api/articles) with GET method.  
 Using API findArticleById (http://localhost:8080/rest/api/articles/{id}) with GET method.  
@@ -101,7 +108,9 @@ Using API createStock (http://localhost:8080/rest/api/stocks) with POST method.
 Using API addStockForWine (http://localhost:8080/rest/api/wines/{wId}/stock/{stId}) with PUT method.  
 (wId refers to wine.id and stId refers to stock.id).   
 Using API addStockForVendor (http://localhost:8080/rest/api/vendors/{vId}/stock/{stId}) with PUT method.  
-(vId refers to vendor.id and stId refers to stock.id).   
+(vId refers to vendor.id and stId refers to stock.id).  
+Using API addItemToStock (http://localhost:8080/rest/api/stocks/{stId}/item/{iId}) with PUT method.  
+(stId refers to stock.id and iId refers to item.id). 
 (2) Retrieve a stock or stocks  
 Using API findAllStocks (http://localhost:8080/rest/api/stocks) with GET method.  
 Using API findStockById (http://localhost:8080/rest/api/stocks/{id}) with GET method.  
