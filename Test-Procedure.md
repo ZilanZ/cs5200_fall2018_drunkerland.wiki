@@ -1,7 +1,25 @@
 ## Admin Domain Object CRUD Test
 test Admins CRUDing a domain object:
 
-1. 
+1. CRUD Stock  
+(1) Create a stock  
+Using API createStock (http://localhost:8080/rest/api/stocks) with POST method.    
+Using API addStockForWine (http://localhost:8080/rest/api/wines/{wId}/stock/{stId}) with PUT method.  
+(wId refers to wine.id and stId refers to stock.id).   
+Using API addStockForVendor (http://localhost:8080/rest/api/vendors/{vId}/stock/{stId}) with PUT method.  
+(vId refers to vendor.id and stId refers to stock.id).  
+Using API addItemToStock (http://localhost:8080/rest/api/stocks/{stId}/item/{iId}) with PUT method.  
+(stId refers to stock.id and iId refers to item.id).  
+(2) Retrieve a stock or stocks  
+Using API findAllStocks (http://localhost:8080/rest/api/stocks) with GET method.  
+Using API findStockById (http://localhost:8080/rest/api/stocks/{id}) with GET method.  
+Using API findStocksByAvailable (http://localhost:8080/rest/api/stocks/available) with GET method.  
+Using API findStocksByVendor (http://localhost:8080/rest/api/stocks/vendor) with POST method.  
+Using API findStocksByWine (http://localhost:8080/rest/api/stocks/wine) with POST method.  
+(3) Update a stock  
+Using API updateStockById (http://localhost:8080/rest/api/stocks/{id}) with PUT method.  
+(4)Delete a stock  
+Using API deleteStockById (http://localhost:8080/rest/api/stocks/{id}) with DELETE method.  
 
 ## Admin User Administration Test
 test administering at least one type of user:
