@@ -77,7 +77,7 @@ Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DE
 (1) Create a wine  
 Using API createWine (http://localhost:8080/rest/api/wines) with POST method.  
 Using API addWinesForSupplier (http://localhost:8080/rest/api/suppliers/{sId}/wine/{wId}) with PUT method.   
-(sId refers to supplier.id and wId refers to wine.id).
+(sId refers to supplier.id and wId refers to wine.id).  
 (2) Retrieve a wine or wines  
 Using API findAllWines (http://localhost:8080/rest/api/wines) with GET method.  
 Using API findAllWineById (http://localhost:8080/rest/api/wines/{id}) with GET method.  
