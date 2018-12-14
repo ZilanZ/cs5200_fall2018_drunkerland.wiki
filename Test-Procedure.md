@@ -51,7 +51,19 @@ Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer
 Using API updateFollowById (http://localhost:8080/rest/api/follows/{id}) with PUT method.     
 (4) Delete a follow 
 Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DELETE method. 
-## End User 2 CRUD (bob/bob) Test
+## End User 2 CRUD (bob/bob) Test  
+1. CRUD Article  
+(1) Create an article   
+Using API createArticle (http://localhost:8080/rest/api/articles) with POST method.  
+(2) Retrieve an article or articles  
+Using API findAllArticles (http://localhost:8080/rest/api/articles) with GET method.  
+Using API findArticleById (http://localhost:8080/rest/api/articles/{id}) with GET method.  
+Using API findArticleByTitle (http://localhost:8080/rest/api/articles/title) with GET method.   
+(3) Update an article  
+Using API updateArticleById (http://localhost:8080/rest/api/articles/{id}) with PUT method.
+(4) Delete an article  
+Using API deleteArticleById (http://localhost:8080/rest/api/articles/{id}) with DELETE method.   
+  
 
 ## End User 3 CRUD (charlie/charlie) Test
 
