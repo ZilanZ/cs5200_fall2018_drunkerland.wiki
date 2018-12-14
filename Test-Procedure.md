@@ -76,6 +76,8 @@ Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DE
 1. CRUD Wine  
 (1) Create a wine  
 Using API createWine (http://localhost:8080/rest/api/wines) with POST method.  
+Using API addWinesForSupplier (http://localhost:8080/rest/api/suppliers/{sId}/wine/{wId}) with PUT method.   
+(sId refers to supplier.id and wId refers to wine.id).
 (2) Retrieve a wine or wines  
 Using API findAllWines (http://localhost:8080/rest/api/wines) with GET method.  
 Using API findAllWineById (http://localhost:8080/rest/api/wines/{id}) with GET method.  
@@ -95,7 +97,9 @@ Using API deleteWineById (http://localhost:8080/rest/api/wines/{id}) with DELETE
 ## End User 4 CRUD (dan/dan) Test  
 1. CRUD Stock  
 (1) Create a stock  
-Using API createStock (http://localhost:8080/rest/api/stocks) with POST method.  
+Using API createStock (http://localhost:8080/rest/api/stocks) with POST method.    
+Using API addStockForWine (http://localhost:8080/rest/api/wines/{wId}/stock/{stId}) with PUT method.   
+Using API addStockForVendor (http://localhost:8080/rest/api/vendors/{vId}/stock/{stId}) with PUT method. 
 (2) Retrieve a stock or stocks  
 Using API findAllStocks (http://localhost:8080/rest/api/stocks) with GET method.  
 Using API findStockById (http://localhost:8080/rest/api/stocks/{id}) with GET method.  
