@@ -6,7 +6,18 @@ test Admins CRUDing a domain object:
 ## Admin User Administration Test
 test administering at least one type of user:
 
-1.
+1. CRUD Supplier  
+(1) Create a supplier  
+Using API createSupplier (http://localhost:8080/rest/api/suppliers) with POST method.  
+(2) Retrieve a supplier or suppliers  
+Using API findAllSuppliers (http://localhost:8080/rest/api/suppliers) with GET method.  
+Using API findSupplierById (http://localhost:8080/rest/api/suppliers/{id}) with GET method.  
+Using API findSupplierByName (http://localhost:8080/rest/api/suppliers/name) with GET method.  
+Using API findSupplierByCredential (http://localhost:8080/rest/api/suppliers/auth) with POST method.  
+(3) Update a supplier  
+Using API updateSupplierById (http://localhost:8080/rest/api/suppliers/{id}) with PUT method.  
+(4) Delete a supplier  
+Using API deleteSupplierById (http://localhost:8080/rest/api/suppliers/{id}) with DELETE method.  
 
 ## Anonymous User Requirement Test
 1. Searching for wines  
