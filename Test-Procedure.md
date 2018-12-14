@@ -22,9 +22,17 @@ test administering at least one type of user:
 (3) Click on the button Register.  
 
 ## End User 1 CRUD (alice/alice) Test  
-1. Placing an order  
+1. CRUD an order  
+(1) Create an order
+Using API createOrder (http://localhost:8080/rest/api/orders) with POST method.   
 Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method.  
-(cId refers to consumer.id and oId refers to order.id)  
+(cId refers to consumer.id and oId refers to order.id).  
+(2) Retrieve an order or orders  
+Using API findAllOrders (http://localhost:8080/rest/api/orders) with GET method.   
+Using API findOrderById (http://localhost:8080/rest/api/orders/{id}) with GET method.  
+Using API findOrdersForConsumer (http://localhost:8080/rest/api/orders/consumer) with POST method.  
+Using API findOrdersByStatus (http://localhost:8080/rest/api/orders/status) with GET method.
+    
 2. Follow a reviewer  
 Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/{rId}) with POST method.  
 (cId refers to consumer.id and rId refers to reviewer.id)  
