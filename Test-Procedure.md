@@ -30,7 +30,7 @@ Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/or
 Using API addItemToOrder (http://localhost:8080/rest/api/orders/{oId}/item/{iId}) with PUT method.  
 (oId refers to order.id and iId refers to item.id).   
 Using API addPackageToItem (http://localhost:8080/rest/api/items/{iId}/package/{pId}) with PUT method.  
-(iId refers to item.id and pId refers to package.id). 
+(iId refers to item.id and pId refers to package.id).  
 (2) Retrieve an order or orders  
 Using API findAllOrders (http://localhost:8080/rest/api/orders) with GET method.   
 Using API findOrderById (http://localhost:8080/rest/api/orders/{id}) with GET method.  
