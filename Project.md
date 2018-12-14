@@ -39,7 +39,7 @@ Item comes from stock.
 An article is related to several wines.  
 
 # **Domain Objects:**
-Wine (**id integer**, _supplier_id integer_, appellation, color, country, date, is_primeurs, name, name_url, region, score, vintage)
+Wine (**id integer**, _supplier_id integer_, appellation varchar, color varchar, country varchar, date date, is_primeurs boolean, name varchar, name_url varchar, region varchar, score float, vintage varchar)
 
 Stock (**id**, _vendor_id_, _wine_id_, amount, available, purchasing_price, selling_price)
 
