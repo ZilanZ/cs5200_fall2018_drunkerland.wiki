@@ -92,4 +92,18 @@ Using API updateWineById (http://localhost:8080/rest/api/wines/{id}) with PUT me
 (4) Delete a wine  
 Using API deleteWineById (http://localhost:8080/rest/api/wines/{id}) with DELETE method.
 
-## End User 4 CRUD (dan/dan) Test
+## End User 4 CRUD (dan/dan) Test  
+1. CRUD Stock  
+(1) Create a stock  
+Using API createStock (http://localhost:8080/rest/api/stocks) with POST method.  
+(2) Retrieve a stock or stocks  
+Using API findAllStocks (http://localhost:8080/rest/api/stocks) with GET method.  
+Using API findStockById (http://localhost:8080/rest/api/stocks/{id}) with GET method.  
+Using API findStocksByAvailable (http://localhost:8080/rest/api/stocks/available) with GET method.  
+Using API findStocksByVendor (http://localhost:8080/rest/api/stocks/vendor) with POST method.  
+Using API findStocksByWine (http://localhost:8080/rest/api/stocks/wine) with POST method.  
+(3) Update a stock  
+Using API updateStockById (http://localhost:8080/rest/api/stocks/{id}) with PUT method.  
+(4)Delete a stock  
+Using API deleteStockById (http://localhost:8080/rest/api/stocks/{id}) with DELETE method. 
+
