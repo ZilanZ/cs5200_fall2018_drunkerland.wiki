@@ -45,8 +45,7 @@ or Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/
 (2) Retrieve an follow or follows  
 Using API findAllFollows (http://localhost:8080/rest/api/follows) with GET method.  
 Using API findFollowById (http://localhost:8080/rest/api/follows/{id}) with GET method.  
-Using API findFollowsByConsumer (http://localhost:8080/rest/api/follows/consumer) with POST method.  
-Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer) with POST method.  
+Using API findFollowsByConsumer (http://localhost:8080/rest/api/follows/consumer) with POST method.    
 (3) Update a follow  
 Using API updateFollowById (http://localhost:8080/rest/api/follows/{id}) with PUT method.     
 (4) Delete a follow 
@@ -62,7 +61,15 @@ Using API findArticleByTitle (http://localhost:8080/rest/api/articles/title) wit
 (3) Update an article  
 Using API updateArticleById (http://localhost:8080/rest/api/articles/{id}) with PUT method.  
 (4) Delete an article  
-Using API deleteArticleById (http://localhost:8080/rest/api/articles/{id}) with DELETE method.   
+Using API deleteArticleById (http://localhost:8080/rest/api/articles/{id}) with DELETE method.  
+
+2. RD Follow  
+(1) Retrieve an follow or follows  
+Using API findAllFollows (http://localhost:8080/rest/api/follows) with GET method.  
+Using API findFollowById (http://localhost:8080/rest/api/follows/{id}) with GET method.  
+Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer) with POST method.   
+(2) Delete a follow 
+Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DELETE method.   
   
 
 ## End User 3 CRUD (charlie/charlie) Test
