@@ -67,7 +67,12 @@ Order (**id integer**,
  status varchar,  
  total_price float)
 
-Article (**id**, _reviewer_id_, created, title, updated, views)
+Article (**id integer**,  
+ _reviewer_id integer_,  
+ created date,  
+ title varchar,  
+ updated date,  
+ views integer)
 
 **Primary Key** is **Bold**, and _Foreign Key_ is _Italic_.
 
