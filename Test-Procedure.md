@@ -38,6 +38,7 @@ Using API updateOrderById (http://localhost:8080/rest/api/orders/{id}) with PUT 
 Using API deleteOrderById (http://localhost:8080/rest/api/orders/{id}) with DELETE method.  
     
 2. Follow a reviewer  
+Using API createFollow (http://localhost:8080/rest/api/follows) with POST method.  
 Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/{rId}) with POST method.  
 (cId refers to consumer.id and rId refers to reviewer.id)  
 
