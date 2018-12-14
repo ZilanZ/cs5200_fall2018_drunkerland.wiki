@@ -11,7 +11,7 @@ test administering at least one type of user:
 ## Anonymous User Requirement Test
 1. Searching for wines  
 (1) Select one attribute you concern about, and enter the attribute value;   
-(2)Click on the search button, the result set will be present.  
+(2) Click on the search button, the result set will be present.  
 2. Login in  
 (1) Click on the button LOGIN;  
 (2) Enter username and password;  
@@ -23,7 +23,11 @@ test administering at least one type of user:
 
 ## End User 1 CRUD (alice/alice) Test  
 1. Placing an order  
-Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method
+Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method.  
+(cId refers to consumer.id and oId refers to order.id)  
+2. Follow a reviewer  
+Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/{rId}) with POST method.  
+(cId refers to consumer.id and rId refers to reviewer.id)  
 
 ## End User 2 CRUD (bob/bob) Test
 
