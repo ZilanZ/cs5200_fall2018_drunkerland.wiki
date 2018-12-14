@@ -23,7 +23,7 @@ test administering at least one type of user:
 
 ## End User 1 CRUD (alice/alice) Test  
 1. CRUD an order  
-(1) Create an order
+(1) Create an order  
 Using API createOrder (http://localhost:8080/rest/api/orders) with POST method.   
 Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method.  
 (cId refers to consumer.id and oId refers to order.id).  
