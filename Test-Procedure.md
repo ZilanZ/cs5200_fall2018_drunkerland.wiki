@@ -72,6 +72,24 @@ Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer
 Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DELETE method.   
   
 
-## End User 3 CRUD (charlie/charlie) Test
+## End User 3 CRUD (charlie/charlie) Test  
+1. CRUD Wine  
+(1) Create a wine  
+Using API createWine (http://localhost:8080/rest/api/wines) with POST method.  
+(2) Retrieve a wine or wines  
+Using API findAllWines (http://localhost:8080/rest/api/wines) with GET method.  
+Using API findAllWineById (http://localhost:8080/rest/api/wines/{id}) with GET method.  
+Using API findWineByName (http://localhost:8080/rest/api/wines/name/{name}) with GET method.  
+Using API findWineByVintage (http://localhost:8080/rest/api/wines/vintage/{vintage}) with GET method.   
+Using API findWineByColor (http://localhost:8080/rest/api/wines/color/{color}) with GET method.   
+Using API findWineByAppellation (http://localhost:8080/rest/api/wines/appellation/{appellation}) with GET method.   
+Using API findWineByCountry (http://localhost:8080/rest/api/wines/country/{country}) with GET method.   
+Using API findWineByRegion (http://localhost:8080/rest/api/wines/region/{region}) with GET method.   
+Using API findWineBetweenScore (http://localhost:8080/rest/api/wines/score) with GET method.   
+Using API findWineByDate (http://localhost:8080/rest/api/wines/date) with GET method.  
+(3) Update a wine  
+Using API updateWineById (http://localhost:8080/rest/api/wines/{id}) with PUT method.  
+(4) Delete a wine  
+Using API deleteWineById (http://localhost:8080/rest/api/wines/{id}) with DELETE method.
 
 ## End User 4 CRUD (dan/dan) Test
