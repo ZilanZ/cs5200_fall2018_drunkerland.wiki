@@ -49,9 +49,10 @@ Wine (**id integer**,
  name varchar,   
  name_url varchar,  
  region varchar,  
- score float, vintage varchar)
+ score float,  
+ vintage varchar)
 
-Stock (**id**, _vendor_id_, _wine_id_, amount, available, purchasing_price, selling_price)
+Stock (**id** integer, _vendor_id_, _wine_id_, amount, available, purchasing_price, selling_price)
 
 Order (**id**, _consumer_id_, created, destination, status, total_price)
 
