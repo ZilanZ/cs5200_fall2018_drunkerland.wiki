@@ -10,7 +10,12 @@ test administering at least one type of user:
 
 ## Anonymous User Requirement Test
 1. Searching for wines  
-(1) Select one attribute you concern about, and enter the attribute value. Click on the search button, the result set will be present.
+(1) Select one attribute you concern about, and enter the attribute value;   
+(2)Click on the search button, the result set will be present.  
+2. Login in  
+(1) Click on the button login;  
+(2) Enter username and password;  
+(3) Click on the button login.
 
 ## End User 1 CRUD (alice/alice) Test  
 1. Placing an order  
