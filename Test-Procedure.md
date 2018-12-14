@@ -22,7 +22,7 @@ test administering at least one type of user:
 (3) Click on the button Register.  
 
 ## End User 1 CRUD (alice/alice) Test  
-1. CRUD an order  
+1. CRUD Order  
 (1) Create an order  
 Using API createOrder (http://localhost:8080/rest/api/orders) with POST method.   
 Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/order/{oId}) with PUT method.  
@@ -37,7 +37,7 @@ Using API updateOrderById (http://localhost:8080/rest/api/orders/{id}) with PUT 
 (4) Delete an order  
 Using API deleteOrderById (http://localhost:8080/rest/api/orders/{id}) with DELETE method.  
     
-2. Follow a reviewer  
+2. CRUD Follow  
 (1) Create a follow 
 Using API createFollow (http://localhost:8080/rest/api/follows) with POST method.  
 or Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/{rId}) with POST method.  
@@ -46,8 +46,11 @@ or Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/
 Using API findAllFollows (http://localhost:8080/rest/api/follows) with GET method.  
 Using API findFollowById (http://localhost:8080/rest/api/follows/{id}) with GET method.  
 Using API findFollowsByConsumer (http://localhost:8080/rest/api/follows/consumer) with POST method.  
-Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer) with POST method.
-
+Using API findFollowsByReviewer (http://localhost:8080/rest/api/follows/reviewer) with POST method.  
+(3) Update a follow  
+Using API updateFollowById (http://localhost:8080/rest/api/follows/{id}) with PUT method.     
+(4) Delete a follow 
+Using API deleteFollowById (http://localhost:8080/rest/api/follows/{id}) with DELETE method. 
 ## End User 2 CRUD (bob/bob) Test
 
 ## End User 3 CRUD (charlie/charlie) Test
