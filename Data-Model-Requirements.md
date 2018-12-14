@@ -1,6 +1,7 @@
 ## User to User Relationship
 1. Consumer and Reviewer  
-A consumer can follow many reviewers, and a reviewer can check out who are following them.
+A consumer can follow many reviewers, and a reviewer can check out who are following them.  
+(For detail steps, please go to [Test Procedure](https://github.com/ZilanZ/cs5200_fall2018_drunkerland/wiki/Test-Procedure)
 
 ## User to Domain Object Relationship
 1. Supplier and Wine  
