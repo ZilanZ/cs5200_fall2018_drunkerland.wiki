@@ -60,7 +60,7 @@ Using API findAllArticles (http://localhost:8080/rest/api/articles) with GET met
 Using API findArticleById (http://localhost:8080/rest/api/articles/{id}) with GET method.  
 Using API findArticleByTitle (http://localhost:8080/rest/api/articles/title) with GET method.   
 (3) Update an article  
-Using API updateArticleById (http://localhost:8080/rest/api/articles/{id}) with PUT method.
+Using API updateArticleById (http://localhost:8080/rest/api/articles/{id}) with PUT method.  
 (4) Delete an article  
 Using API deleteArticleById (http://localhost:8080/rest/api/articles/{id}) with DELETE method.   
   
