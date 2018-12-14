@@ -31,7 +31,11 @@ Using API addOrderForConsumer (http://localhost:8080/rest/api/consumers/{cId}/or
 Using API findAllOrders (http://localhost:8080/rest/api/orders) with GET method.   
 Using API findOrderById (http://localhost:8080/rest/api/orders/{id}) with GET method.  
 Using API findOrdersForConsumer (http://localhost:8080/rest/api/orders/consumer) with POST method.  
-Using API findOrdersByStatus (http://localhost:8080/rest/api/orders/status) with GET method.
+Using API findOrdersByStatus (http://localhost:8080/rest/api/orders/status) with GET method.  
+(3) Update an order  
+Using API updateOrderById (http://localhost:8080/rest/api/orders/{id}) with PUT method.  
+(4) Delete an order  
+Using API deleteOrderById (http://localhost:8080/rest/api/orders/{id}) with DELETE method.  
     
 2. Follow a reviewer  
 Using API createFollow2 (http://localhost:8080/rest/api/follows/{cId}/follow/{rId}) with POST method.  
