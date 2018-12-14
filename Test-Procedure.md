@@ -13,9 +13,13 @@ test administering at least one type of user:
 (1) Select one attribute you concern about, and enter the attribute value;   
 (2)Click on the search button, the result set will be present.  
 2. Login in  
-(1) Click on the button login;  
+(1) Click on the button LOGIN;  
 (2) Enter username and password;  
-(3) Click on the button login.
+(3) Click on the button Login.  
+3. Sign up  
+(1) Click on the button REGISTER;  
+(2) Enter first name, last name, username and password;  
+(3) Click on the button Register.  
 
 ## End User 1 CRUD (alice/alice) Test  
 1. Placing an order  
