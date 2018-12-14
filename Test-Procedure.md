@@ -109,7 +109,7 @@ Using API addStockForWine (http://localhost:8080/rest/api/wines/{wId}/stock/{stI
 Using API addStockForVendor (http://localhost:8080/rest/api/vendors/{vId}/stock/{stId}) with PUT method.  
 (vId refers to vendor.id and stId refers to stock.id).  
 Using API addItemToStock (http://localhost:8080/rest/api/stocks/{stId}/item/{iId}) with PUT method.  
-(stId refers to stock.id and iId refers to item.id). 
+(stId refers to stock.id and iId refers to item.id).  
 (2) Retrieve a stock or stocks  
 Using API findAllStocks (http://localhost:8080/rest/api/stocks) with GET method.  
 Using API findStockById (http://localhost:8080/rest/api/stocks/{id}) with GET method.  
